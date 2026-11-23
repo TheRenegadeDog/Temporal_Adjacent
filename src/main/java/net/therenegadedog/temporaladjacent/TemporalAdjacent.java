@@ -42,7 +42,6 @@ public class TemporalAdjacent {
 
         ModDataComponentTypes.register(modEventBus);
 
-
         NeoForge.EVENT_BUS.register(this);
 
         // Register the item to a creative tab

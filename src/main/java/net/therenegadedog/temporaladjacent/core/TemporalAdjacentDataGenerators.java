@@ -28,6 +28,7 @@ public class TemporalAdjacentDataGenerators {
         generator.addProvider(true, new ModRecipeProvider.Runner(packOutput, lookupProvider));
         generator.addProvider(true, new ModSoundsProvider(packOutput));
         generator.addProvider(true, new ModDataMapProvider(packOutput, lookupProvider));
+        generator.addProvider(true, new ModDatapackProvider(packOutput, lookupProvider));
 
     }
 }
