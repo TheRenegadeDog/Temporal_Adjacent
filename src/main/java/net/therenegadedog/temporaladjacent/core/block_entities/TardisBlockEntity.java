@@ -20,7 +20,7 @@ import net.therenegadedog.temporaladjacent.core.ModSounds;
 
 import java.util.function.Supplier;
 
-public class TardisBlockEntity extends BlockEntity implements GeoBlockEntity{
+public class TardisBlockEntity extends BlockEntity implements GeoBlockEntity {
     BlockPos pos;
     private final AnimatableInstanceCache geoCache = GeckoLibUtil.createInstanceCache(this);
 
@@ -32,34 +32,16 @@ public class TardisBlockEntity extends BlockEntity implements GeoBlockEntity{
             RawAnimation.begin().thenPlayAndHold("animation.tardis.door_close");
 
     public TardisBlockEntity(BlockPos worldPosition, BlockState blockState) {
-        super(ModBlockEntities.TARDIS_BLOCK_ENTITY_TYPE.get(),worldPosition, blockState);
-    }
-    @Override
-    public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
-        controllers.add(DefaultAnimations.triggerOnlyController()
-                .triggerableAnim("Door_Open", DOOR_OPEN)
-                .triggerableAnim("Door_Close", DOOR_CLOSE));
+        super(ModBlockEntities.TARDIS_BLOCK_ENTITY_TYPE.get(), worldPosition, blockState);
     }
 
+    @Override
+    public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
+
+    }
 
     @Override
     public AnimatableInstanceCache getAnimatableInstanceCache() {
         return this.geoCache;
-    }
-
-    public void toggleDoor() {
-        doorOpen = !doorOpen;
-
-        if (doorOpen) {
-            triggerAnim("Actions", "Door_Open");
-            level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), ModSounds.ZEITON_CLOCK_USE.get(), SoundSource.BLOCKS);
-        } else {
-            triggerAnim("Actions", "Door_Close");
-            level.playSound(null, pos.getX(), pos.getY(), pos.getZ(), ModSounds.ZEITON_CLOCK_USE.get(), SoundSource.BLOCKS);
-        }
-    }
-
-    public boolean isDoorOpen() {
-        return doorOpen;
     }
 }

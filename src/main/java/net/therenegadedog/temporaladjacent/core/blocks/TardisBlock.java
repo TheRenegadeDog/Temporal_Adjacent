@@ -37,7 +37,6 @@ public class TardisBlock extends Block implements EntityBlock {
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
         if (!level.isClientSide()) {
             if (level.getBlockEntity(pos) instanceof TardisBlockEntity tardis) {
-                tardis.toggleDoor();
             }
         }
         return InteractionResult.SUCCESS;
