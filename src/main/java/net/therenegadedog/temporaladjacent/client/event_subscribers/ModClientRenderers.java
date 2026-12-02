@@ -16,6 +16,6 @@ public class ModClientRenderers {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(ModBlockEntities.TARDIS_BLOCK_ENTITY_TYPE.get(), TardisBlockEntityRenderer::new);
-        event.registerBlockEntityRenderer(ModBlockEntities.ARTRON_ENERGY_BLOCK_ENTITY.get(), ArtronEnergyBlockRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.ARTRON_ENERGY_BLOCK_ENTITY_TYPE.get(), ArtronEnergyBlockRenderer::new);
     }
 }

@@ -27,7 +27,7 @@ public class ModBlockEntities {
                     // This assumes the existence of the referenced blocks as DeferredBlock<Block>s.
                     ModBlocks.TARDIS.get()
             ));
-    public static final Supplier<BlockEntityType<ArtronEnergyBlockEntity>> ARTRON_ENERGY_BLOCK_ENTITY = BLOCK_ENTITY_TYPES.register(
+    public static final Supplier<BlockEntityType<ArtronEnergyBlockEntity>> ARTRON_ENERGY_BLOCK_ENTITY_TYPE = BLOCK_ENTITY_TYPES.register(
             "artron_block_entity",
             // The block entity type.
             () -> new BlockEntityType<>(

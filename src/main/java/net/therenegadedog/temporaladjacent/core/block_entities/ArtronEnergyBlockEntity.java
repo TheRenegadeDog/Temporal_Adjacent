@@ -18,7 +18,7 @@ public class ArtronEnergyBlockEntity extends BlockEntity implements GeoBlockEnti
     }
 
     public ArtronEnergyBlockEntity(BlockPos worldPosition, BlockState blockState) {
-        super(ModBlockEntities.ARTRON_ENERGY_BLOCK_ENTITY.get(), worldPosition, blockState);
+        super(ModBlockEntities.ARTRON_ENERGY_BLOCK_ENTITY_TYPE.get(), worldPosition, blockState);
     }
 
     @Override
