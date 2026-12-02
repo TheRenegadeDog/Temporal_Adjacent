@@ -24,13 +24,6 @@ public class TardisBlockEntity extends BlockEntity implements GeoBlockEntity {
     BlockPos pos;
     private final AnimatableInstanceCache geoCache = GeckoLibUtil.createInstanceCache(this);
 
-    private boolean doorOpen = false;
-
-    private static final RawAnimation DOOR_OPEN =
-            RawAnimation.begin().thenPlayAndHold("animation.tardis.door_open");
-    private static final RawAnimation DOOR_CLOSE =
-            RawAnimation.begin().thenPlayAndHold("animation.tardis.door_close");
-
     public TardisBlockEntity(BlockPos worldPosition, BlockState blockState) {
         super(ModBlockEntities.TARDIS_BLOCK_ENTITY_TYPE.get(), worldPosition, blockState);
     }

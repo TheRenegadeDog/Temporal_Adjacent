@@ -11,6 +11,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.therenegadedog.temporaladjacent.TemporalAdjacent;
+import net.therenegadedog.temporaladjacent.core.blocks.ArtronEnergyBlock;
 import net.therenegadedog.temporaladjacent.core.blocks.TardisBlock;
 import net.therenegadedog.temporaladjacent.core.energy.ArtronResonanceCollectorBlock;
 import net.therenegadedog.temporaladjacent.core.energy.CreativeArtronResonanceCollectorBlock;
@@ -63,6 +64,7 @@ public class ModBlocks {
                     .lightLevel(state -> state.getValue(CreativeArtronResonanceCollectorBlock.CLICKED) ? 15 : 0)));
     public static final DeferredBlock<Block> TARDIS = registerBlock("tardis", TardisBlock::new);
     // <-- This indicates that when CLICKED is true, it will produce a light level of 15, and 0 if false
+    public static final DeferredBlock<Block> ARTRON_ENERGY_BLOCK = registerBlock("artron_energy_block", ArtronEnergyBlock::new);
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {
         DeferredBlock<T> toReturn = BLOCKS.registerBlock(name, function);
