@@ -24,6 +24,6 @@ public class ArtronEnergyBlockRenderer<R extends BlockEntityRenderState & GeoRen
 
     @Override
     public AABB getRenderBoundingBox(ArtronEnergyBlockEntity blockEntity) {
-        return super.getRenderBoundingBox(blockEntity).inflate(2.0D,2.0D,2.0D);
+        return super.getRenderBoundingBox(blockEntity).inflate(1.0D,1.0D,1.0D);
     }
 }

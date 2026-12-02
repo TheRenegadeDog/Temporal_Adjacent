@@ -33,6 +33,7 @@ public class ModModelProvider extends ModelProvider {
 
         // BLOCK ENTITIES
         blockModels.createNonTemplateModelBlock(ModBlocks.TARDIS.get());
+        blockModels.createNonTemplateModelBlock(ModBlocks.ARTRON_ENERGY_BLOCK.get());
 
         blockModels.blockStateOutput.accept( // <-- This tells the generator to generate two different json files for on and off, one has the suffix with on and the other has it off.
                 MultiVariantGenerator.dispatch(ModBlocks.ARTRON_RESONANCE_COLLECTOR.get())

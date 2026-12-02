@@ -47,6 +47,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.CREATIVE_ARTRON_RESONANCE_COLLECTOR);
                         output.accept(ModItems.FREQUENCY_SCANNER);
                         output.accept(ModBlocks.TARDIS);
+                        output.accept(ModBlocks.ARTRON_ENERGY_BLOCK);
                     })
                     .build());
 

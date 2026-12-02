@@ -13,12 +13,12 @@
     "block.temporaladjacent.artron_resonance_collector": "Artron Resonance Collector",
     "block.temporaladjacent.creative_artron_resonance_collector": "Creative  Resonance Collector",
     "block.temporaladjacent.tardis": "TARDIS",
+    "block.temporaladjacent.artron_energy_block": "Artron Collector",
 
     "creativetab.temporaladjacent.space_ores_tabs": "Space Ores",
     "creativetab.temporaladjacent.space_blocks_tabs": "Space Blocks",
     "creativetab.temporaladjacent.space_items_tabs": "Space Items",
     "creativetab.temporaladjacent.tardis": "Tardis",
-
     "sounds.temporal_adjacent.zeiton_clock": "Used Zeiton Clock"
 
 }

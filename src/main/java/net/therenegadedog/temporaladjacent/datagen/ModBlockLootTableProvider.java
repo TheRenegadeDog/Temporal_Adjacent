@@ -33,6 +33,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.ZEITON_CRYSTAL_DEEPSLATE_ORE.get(), block -> createMultipleOreDrops(block, ModItems.UNREFINED_ZEITON.get(), 3, 5));
         dropSelf(ModBlocks.ARTRON_RESONANCE_COLLECTOR.get());
         dropSelf(ModBlocks.CREATIVE_ARTRON_RESONANCE_COLLECTOR.get());
+        dropSelf(ModBlocks.ARTRON_ENERGY_BLOCK.get());
     }
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {
         HolderLookup.RegistryLookup<Enchantment> enchantments = this.registries.lookupOrThrow(Registries.ENCHANTMENT);
